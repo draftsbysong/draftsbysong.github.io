@@ -79,5 +79,13 @@ const pageTitle = title ? `${title} — Drafts by Song` : 'Drafts by Song';
         });
       })();
     </script>
+    {import.meta.env.PROD && (
+      <script
+        is:inline
+        type="module"
+        src="https://static.cloudflareinsights.com/beacon.min.js"
+        data-cf-beacon='{"token": "55d506fa08c44b9bb6b03e2804eee9cc"}'
+      ></script>
+    )}
   </body>
 </html>
